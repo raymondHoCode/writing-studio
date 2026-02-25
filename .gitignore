@@ -1,0 +1,73 @@
+# =========================
+# Python
+# =========================
+
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+.env
+
+# Environment variables
+.env.local
+.env.development
+.env.production
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# =========================
+# FastAPI / backend
+# =========================
+
+*.db
+*.sqlite3
+
+# =========================
+# Logs
+# =========================
+
+*.log
+
+# =========================
+# VS Code
+# =========================
+
+.vscode/
+
+# =========================
+# Mac
+# =========================
+
+.DS_Store
+
+# =========================
+# Node / React frontend
+# =========================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React build output
+build/
+dist/
+
+# =========================
+# IDE
+# =========================
+
+.idea/
+
+# =========================
+# OS files
+# =========================
+
+Thumbs.db
